@@ -8,7 +8,6 @@ framework:
         resource: "%kernel.project_dir%/tests/App/routing.yml"
         utf8: true
     form:            false
-    validation:      false
     csrf_protection: true
     session:
         # handler_id set to null will use default session handler from php.ini
